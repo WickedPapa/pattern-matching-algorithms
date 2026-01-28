@@ -5,7 +5,7 @@ import lombok.NonNull;
 public interface PatternMatchingService {
     int findFirstIndexOfPattern(char[] text, char[] pattern);
     String implementationName();
-    default int printInfoFindFirstIndexOfPattern(@NonNull String text, @NonNull String pattern) {
+    default void printInfoFindFirstIndexOfPattern(@NonNull String text, @NonNull String pattern) {
         System.out.println("TEXT: " + text);
         System.out.println("PATTERN: " + pattern);
         long start = System.nanoTime();
@@ -14,6 +14,5 @@ public interface PatternMatchingService {
         long durationNs = end - start;
         System.out.println("THE INDEX OF THE FIRST CHAR OF THE FIRST MATCH IS (-1 if not present): " + index);
         System.out.println("Execution time: " + durationNs + " ns (" + (durationNs / 1_000_000.0) + " ms)");
-        return index;
     }
 }

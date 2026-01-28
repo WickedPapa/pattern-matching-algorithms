@@ -1,8 +1,5 @@
 package com.exercise.pattern_matching_algorithms.service;
 
-import java.util.HashMap;
-import java.util.Map;
-
 public class SimplePatternMatchingServiceImpl implements PatternMatchingService {
     @Override
     public int findFirstIndexOfPattern(char[] text, char[] pattern) {
@@ -39,15 +36,5 @@ public class SimplePatternMatchingServiceImpl implements PatternMatchingService 
     @Override
     public String implementationName() {
         return "Boyer-Moore Implementation";
-    }
-
-    private Map<Character, Integer> buildLastOccurrenceTable(char[] pattern) {
-        Map<Character, Integer> table = new HashMap<>();
-
-        for (int i = 0; i < pattern.length; i++) {
-            table.put(pattern[i], i);
-        }
-
-        return table;
     }
 }
