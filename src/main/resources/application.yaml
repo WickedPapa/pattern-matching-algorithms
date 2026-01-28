@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: pattern-matching-algorithms
+
+pattern-matching:
+  #implementation: SIMPLE_PATTERN_MATCHING
+  implementation: BOYER_MOORE
